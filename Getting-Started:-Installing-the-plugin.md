@@ -1,2 +1,4 @@
-# Getting Started: Installing the plugin
+# Installing Bibtex Formatter (for Zoter) 
+
+# Installing Better BibTex
 
