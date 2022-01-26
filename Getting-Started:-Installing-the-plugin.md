@@ -1,3 +1,11 @@
+# Installing BibNotes Formatter (for Zotero) 
+The plugin is currently not not registered as a standard community plugin for downloading or updating within Obsidian. In order to install, you need to:
+- access the last version of the plugin on the [github repository](https://github.com/stefanopagliari/bibnotes/releases).
+- download the bibnotes.zip file and unzip it into your vault's .obsidian/plugins/ directory. This folder can be accessed from Obsidian settings
+- enable the plugin from the Obsidian settings. 
+
+![](/images/Plugin_Installation.png)
+
 # Zotero
 Zotero is a powerful and flexible open source reference manager, available for Mac, Windows, and Linux. In addition to storing bibliographical information on a wide range of sources, Zotero works as a database where you can store PDF files, annotations extracted from these files, and other notes. All these elements are used by BibNotes Formatter to generate literature notes.
 
